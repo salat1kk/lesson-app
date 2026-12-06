@@ -160,8 +160,7 @@ class MainActivity : AppCompatActivity() {
 
             val info = TextView(this).apply {
                 layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
-                text = "${lesson.emoji} ${lesson.subject}
-${lesson.formatRange()} · ${lesson.room}"
+               text = "${lesson.emoji} ${lesson.subject}\n${lesson.formatRange()} · ${lesson.room}"
                 textSize = 15f
             }
 
